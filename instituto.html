@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 04</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1 id="titulo">INSTITUTO</h1>
+    </header>
+    <main>
+        <div id="formulario">
+            
+            <form id="formulario-alumno">
+                <label for="campo-nombre">Nombre:</label>
+                <input type="text" required name="nombre-alumno" id="campo-nombre" placeholder="Escriba el nombre del alumno" size="40"><br><br>
+                <label for="campo-edad">Edad:</label>
+                <input  type="number" required name="edad-alumno" id="campo-edad" placeholder="Escriba la edad del alumno" size="40"><br><br>
+                <label for="campo-curso">Curso:</label>
+                <input  type="number" required name="curso-alumno" id="campo-curso" placeholder="Escriba el curso del alumno" size="40"><br><br>
+            </form>
+                <button onclick="agregarAlumno()">Agregar alumno</button><br><br>
+                <button onclick="eliminarAlumno()">Eliminar alumno</button><br><br>
+        </div>
+        <div id="subtitulo">
+            <h2>Listado de alumnos</h2>
+            <ul id="listado-alumnos">
+            </ul>
+        </div>
+    </main>
+    <footer>
+       © Desarrollado por Luis Enrique Molina Moreno. 2025
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
